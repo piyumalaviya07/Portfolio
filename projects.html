@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Projects | Priyanshi Malaviya</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#0f172a;
+      color:white;
+    }
+
+    .navbar{
+      background:#020617;
+      padding:15px 0;
+    }
+
+    .navbar-brand{
+      font-size:30px;
+      font-weight:700;
+      color:white !important;
+    }
+
+    .navbar-brand span{
+      color:#ff4ecd;
+    }
+
+    .project-section{
+      padding:120px 0 80px;
+    }
+
+    .section-title{
+      text-align:center;
+      margin-bottom:60px;
+    }
+
+    .section-title h1{
+      font-size:55px;
+      color:#ff4ecd;
+      font-weight:700;
+    }
+
+    .project-card{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:25px;
+      overflow:hidden;
+      transition:0.4s;
+      height:100%;
+    }
+
+    .project-card:hover{
+      transform:translateY(-10px);
+      border-color:#ff4ecd;
+    }
+
+    .project-card img{
+      width:100%;
+      height:250px;
+      object-fit:cover;
+    }
+
+    .project-content{
+      padding:25px;
+    }
+
+    .project-content h3{
+      color:#ff4ecd;
+      margin-bottom:15px;
+      font-weight:700;
+    }
+
+    .project-content p{
+      color:#cbd5e1;
+      line-height:1.8;
+    }
+
+    .tech span{
+      display:inline-block;
+      background:#ff4ecd;
+      color:white;
+      padding:8px 15px;
+      border-radius:30px;
+      margin:5px;
+      font-size:14px;
+    }
+
+    .btn-pink{
+      background:#ff4ecd;
+      color:white;
+      padding:12px 28px;
+      border-radius:50px;
+      text-decoration:none;
+      display:inline-block;
+      margin-top:20px;
+      transition:0.4s;
+    }
+
+    .btn-pink:hover{
+      background:#ff2dbb;
+      color:white;
+      transform:translateY(-5px);
+    }
+
+    footer{
+      text-align:center;
+      padding:30px 0;
+      border-top:1px solid rgba(255,255,255,0.1);
+      color:#94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        Priyanshi <span>Malaviya</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Projects -->
+  <section class="project-section">
+
+    <div class="container">
+
+      <div class="section-title">
+        <h1>My Projects</h1>
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Project 1 -->
+        <div class="col-lg-6">
+          <div class="project-card">
+
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?q=80&w=1200&auto=format&fit=crop" alt="Portfolio">
+
+            <div class="project-content">
+
+              <h3>Portfolio Website</h3>
+
+              <p>
+                Designed and developed a modern responsive portfolio website
+                using HTML, CSS, Bootstrap, and JavaScript.
+                Includes hero section, about section, skills, projects,
+                services, and contact form.
+              </p>
+
+              <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Bootstrap</span>
+                <span>JavaScript</span>
+              </div>
+
+              <a href="#" class="btn-pink">
+                Live Demo
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="col-lg-6">
+          <div class="project-card">
+
+            <img src="https://images.unsplash.com/photo-1556740749-887f6717d7e4?q=80&w=1200&auto=format&fit=crop" alt="Restaurant">
+
+            <div class="project-content">
+
+              <h3>Restaurant Website</h3>
+
+              <p>
+                Created a stylish and responsive restaurant website with
+                beautiful sections, food showcase, smooth layout,
+                and mobile-friendly design.
+              </p>
+
+              <div class="tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>Bootstrap</span>
+              </div>
+
+              <a href="https://piyumalaviya07.github.io/restaurant-website/" class="btn-pink">
+                Live Demo
+              </a>
+
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 Priyanshi Malaviya | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
